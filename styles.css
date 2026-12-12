@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+
 body {
   margin: 0;
   padding: 0;
@@ -10,12 +12,12 @@ body {
   align-items: center;
   overflow: hidden;
   text-align: center;
-  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  
   background: linear-gradient(
     to bottom,
     #FFD527 0%,
-    #FFC2D1 25%,
-    #FFC2D1 75%,
+    #FFC2D1 15%,
+    #FFC2D1 85%,
     #2660EF 100%
   );
 }
@@ -28,8 +30,12 @@ img {
   margin: 20px auto;
   border-radius: 12px;
 }
-h1 { font-size: clamp(2rem, 10vw, 5rem); margin-bottom: 0.2em; color: #FF3300; }
-h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: normal; color: #FF3300;  }
+h1 { font-size: clamp(2rem, 10vw, 5rem);
+      margin-bottom: 0.2em; color: #f13b3b;
+      font-family: 'Caprasimo', 'Cooper Black', Georgia, serif;
+      text-transform: uppercase;}
+      
+h2 { font-size: clamp(2rem, 5vw, 3rem); font-weight: bold; color: #FF3300;  }
 
 .moving-image {
   width: 170px; /* Adjust to your preferred image size */
